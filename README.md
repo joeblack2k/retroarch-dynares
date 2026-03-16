@@ -16,6 +16,7 @@ It exists for one practical reason:
 - [RGB-Pi DynaRes Compatibility](docs/RGBPI_DYNARES.md)
 - [RGB-Pi Build and Release Notes](docs/RGBPI_BUILD_AND_RELEASE.md)
 - [Project Status](docs/STATUS.md)
+- [How To Continue](docs/HOW_TO_CONTINUE.md)
 
 ## Key files
 
